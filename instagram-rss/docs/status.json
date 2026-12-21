@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-20T23:43:29.368190+00:00",
+  "last_checked_utc": "2026-12-21T05:57:29.003893+00:00",
   "received_new_this_check": 0,
   "total_items_in_rss": 0,
   "session_configured": false,
@@ -8,8 +8,8 @@
     "galeriaalentar"
   ],
   "errors": [
-    "@onda_mx posts: 302 Found when accessing https://www.instagram.com/onda_mx/",
-    "@galeriaalentar posts: 302 Found when accessing https://www.instagram.com/galeriaalentar/",
+    "@onda_mx posts: JSON Query to api/v1/users/web_profile_info/: 429 Too Many Requests when accessing https://www.instagram.com/api/v1/users/web_profile_info/?username=onda_mx",
+    "@galeriaalentar posts: JSON Query to api/v1/users/web_profile_info/: 429 Too Many Requests when accessing https://www.instagram.com/api/v1/users/web_profile_info/?username=galeriaalentar",
     "Stories require an authorized Instagram session; no session is configured."
   ],
   "note": "An empty feed is not evidence that Instagram was successfully queried; media URLs expire."
